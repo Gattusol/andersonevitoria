@@ -7,7 +7,7 @@
 .home-gallery figure{margin:0;overflow:hidden;background:#e9e2d4;aspect-ratio:4/5}
 .home-gallery img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .home-gallery figure:hover img{transform:scale(1.035)}
-@media(max-width:800px){.home-gallery{grid-template-columns:1fr;max-width:540px;gap:16px}.home-gallery figure{aspect-ratio:4/5}.hero-photo{background-position:center center}}\n.home-story-photo{background:linear-gradient(0deg,rgba(8,24,43,.10),rgba(8,24,43,.10)),url("fotos/foto-principal.jpg") center 38%/cover no-repeat}\n.home-story-photo:after{content:none}
+@media(max-width:800px){.home-gallery{grid-template-columns:1fr;max-width:540px;gap:16px}.home-gallery figure{aspect-ratio:4/5}.hero-photo{background-position:center 100%}}\n.home-story-photo{background:linear-gradient(0deg,rgba(8,24,43,.10),rgba(8,24,43,.10)),url("fotos/foto-principal.jpg") center 38%/cover no-repeat}\n.home-story-photo:after{content:none}
 
 /* Foto real na chamada da seção Nossa História */
 .home-story-photo{background:url("/assets/fotos/foto-principal.jpg") center 38%/cover no-repeat !important;}
