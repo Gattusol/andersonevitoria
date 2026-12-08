@@ -4,3 +4,23 @@
 @media(max-width:800px){.nav{display:none}.menu-btn{display:block}.topbar{flex-wrap:wrap}.mobile-nav{width:100%;display:none;flex-direction:column;gap:15px;padding:10px 0 5px;font-size:12px;letter-spacing:1px}.mobile-nav.open{display:flex}.hero{min-height:520px}.section{padding:60px 6vw}.split{grid-template-columns:1fr;gap:30px}.photo{min-height:300px;order:2}.cards,.gift-grid{grid-template-columns:1fr}.countdown{gap:6px}.count-box{min-width:0;flex:1;padding:15px 6px}.count-box strong{font-size:27px}.count-box span{font-size:8px}.form-wrap{padding:24px}.form-grid{grid-template-columns:1fr}.page-hero{padding:58px 6vw}}
 
 .story-text{max-width:900px}.story-text h2{margin:12px 0 30px}.story-text p{font-size:16px;line-height:2;color:var(--muted);margin:0 0 23px}.story-text .gold-rule{margin:38px auto 0}
+
+/* Estilos da galeria Nossa História */
+
+/* Galeria da nossa história */
+.story-section{padding-top:72px;padding-bottom:82px}
+.story-text{max-width:900px}
+.story-text h2{margin:12px 0 30px}
+.story-text p{font-size:16px;line-height:2;color:var(--muted);margin:0 0 23px}
+.story-photo{margin:28px 0 34px;overflow:hidden;background:#eee9df}
+.story-photo img{display:block;width:100%;height:100%;max-height:680px;object-fit:cover}
+.story-photo--portrait{max-width:620px;margin:34px auto 42px}
+.story-photo--portrait img{max-height:720px;object-fit:contain;background:#f0ece5}
+.story-photo figcaption,.story-caption{font-family:'Playfair Display',serif;color:#9a7a4b;font-size:15px;text-align:center;line-height:1.6;margin-top:12px}
+.story-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:32px 0 12px}
+.story-gallery .story-photo{margin:0}
+.story-gallery .story-photo img{height:440px;object-fit:cover}
+.story-gallery--proposal .story-photo img{height:520px;object-fit:cover}
+.story-caption{margin:0 0 34px}
+.story-text .gold-rule{margin:38px auto 0}
+@media(max-width:700px){.story-section{padding-top:52px;padding-bottom:58px}.story-gallery{grid-template-columns:1fr}.story-gallery .story-photo img,.story-gallery--proposal .story-photo img{height:auto;max-height:620px;object-fit:contain}.story-photo--portrait{max-width:100%}.story-photo--portrait img{max-height:620px}}
