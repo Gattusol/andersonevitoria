@@ -1,69 +1,11 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Confirme sua presença no casamento de Anderson e Vitória.">
-<title>Confirmação de presença | Anderson &amp; Vitória</title>
-<link rel="stylesheet" href="assets/style.css">
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="index.html">A <span style="color:#fff">&amp;</span> V</a>
-  <nav class="nav">
-    <a href="index.html">Início</a><a href="historia.html">Nossa história</a><a href="cerimonia.html">Cerimônia</a><a class="active" href="presenca.html">Presença</a><a href="presentes.html">Presentes</a>
-  </nav>
-  <button class="menu-btn" aria-label="Abrir menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">MENU ☰</button>
-  <nav class="mobile-nav"><a href="index.html">Início</a><a href="historia.html">Nossa história</a><a href="cerimonia.html">Cerimônia</a><a href="presenca.html">Presença</a><a href="presentes.html">Presentes</a></nav>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Celebre conosco esse momento especial."><title>Confirmação de presença | Anderson & Vitória</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar">
+<a class="brand" href="index.html">A <span style="color:#fff">&</span> V</a>
+<nav class="nav">
+<a href="index.html">Início</a><a href="historia.html">Nossa história</a><a href="cerimonia.html">Cerimônia</a><a href="presenca.html">Presença</a><a href="presentes.html">Presentes</a>
+</nav>
+<button class="menu-btn" aria-label="Abrir menu" onclick="document.querySelector('.mobile-nav').classList.toggle('open')">MENU ☰</button>
+<nav class="mobile-nav"><a href="index.html">Início</a><a href="historia.html">Nossa história</a><a href="cerimonia.html">Cerimônia</a><a href="presenca.html">Presença</a><a href="presentes.html">Presentes</a></nav>
 </header>
-
-<section class="page-hero rsvp-hero">
-  <div class="eyebrow">Sua presença é muito especial</div>
-  <h1>Confirme sua presença</h1>
-  <p>Estamos preparando cada detalhe com muito carinho. Será uma alegria celebrar esse dia com você!</p>
-</section>
-
-<section class="section rsvp-section">
-  <form class="form-wrap rsvp-form" id="rsvp-form">
-    <div class="rsvp-heading">
-      <div class="eyebrow" style="color:#a27e43">Anderson &amp; Vitória · 27.03.2027</div>
-      <h2>Você estará conosco?</h2>
-      <p class="muted">Preencha seus dados e informe se poderá participar desse momento especial.</p>
-    </div>
-
-    <div class="rsvp-fields">
-      <div>
-        <label for="nome">Nome completo</label>
-        <input id="nome" name="nome" type="text" autocomplete="name" maxlength="120" required placeholder="Digite seu nome completo">
-      </div>
-      <div>
-        <label for="whatsapp">WhatsApp <span class="optional">(opcional)</span></label>
-        <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(00) 00000-0000">
-      </div>
-      <fieldset class="attendance-field">
-        <legend>Você poderá comparecer?</legend>
-        <label class="attendance-option">
-          <input type="radio" name="presenca" value="Sim, estarei presente" required>
-          <span class="attendance-card"><strong>Sim, estarei presente!</strong><small>Será um prazer comemorar com vocês.</small></span>
-        </label>
-        <label class="attendance-option">
-          <input type="radio" name="presenca" value="Não poderei comparecer">
-          <span class="attendance-card"><strong>Infelizmente, não poderei ir</strong><small>Mas estarei torcendo pela felicidade de vocês.</small></span>
-        </label>
-      </fieldset>
-      <div>
-        <label for="mensagem">Deixe uma mensagem <span class="optional">(opcional)</span></label>
-        <textarea id="mensagem" name="mensagem" rows="4" maxlength="500" placeholder="Escreva uma mensagem carinhosa aos noivos..."></textarea>
-      </div>
-    </div>
-
-    <button class="btn rsvp-submit" type="submit">Enviar resposta</button>
-    <p class="notice rsvp-notice">Formulário em preparação: as respostas ainda não são enviadas nem armazenadas. A validação da lista de convidados e a integração com a planilha serão ativadas quando a lista estiver pronta.</p>
-    <p class="rsvp-feedback" id="rsvp-feedback" role="status" aria-live="polite"></p>
-  </form>
-</section>
-
-<footer class="footer"><div class="brand">A &amp; V</div><div class="gold-rule"></div><p>UM NOVO CAPÍTULO COMEÇA AQUI</p><p style="letter-spacing:1px">27 • 03 • 2027 · COM CARINHO, ANDERSON &amp; VITÓRIA</p></footer>
-<script src="assets/script.js"></script>
-</body>
-</html>
+<section class="page-hero"><div class="eyebrow">Sua presença é muito especial</div><h1>Confirme sua presença</h1><p>Preencha os dados abaixo para nos ajudar a preparar esse dia com todo carinho.</p></section>
+<section class="section"><form class="form-wrap" id="rsvp-form"><h3>Será uma alegria ter você conosco!</h3><p class="muted">Confirmação demonstrativa. O armazenamento das respostas será integrado posteriormente.</p><div class="form-grid"><div><label for="nome">Nome completo</label><input id="nome" name="nome" required placeholder="Seu nome"></div><div><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="seu@email.com"></div></div><label for="presenca">Você poderá comparecer?</label><select id="presenca" name="presenca" required><option value="">Selecione</option><option>Sim, estarei presente!</option><option>Infelizmente não poderei comparecer</option></select><label for="acompanhantes">Número de acompanhantes</label><select id="acompanhantes" name="acompanhantes"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select><label for="mensagem">Deixe uma mensagem (opcional)</label><textarea id="mensagem" name="mensagem" rows="4" placeholder="Uma mensagem para os noivos"></textarea><button class="btn" type="submit">Enviar confirmação</button><p class="notice">Esta é uma versão inicial do formulário; os dados ainda não são armazenados.</p></form></section>
+<footer class="footer"><div class="brand">A & V</div><div class="gold-rule"></div><p>UM NOVO CAPÍTULO COMEÇA AQUI</p><p style="letter-spacing:1px">27 • 03 • 2027 · COM CARINHO, ANDERSON & VITÓRIA</p></footer><script src="assets/script.js"></script></body></html>
