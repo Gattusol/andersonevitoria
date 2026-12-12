@@ -12,5 +12,5 @@
   update();setInterval(update,1000);
  }
  const form=document.getElementById('rsvp-form');
- if(form) form.addEventListener('submit',e=>{e.preventDefault();const feedback=document.getElementById('rsvp-feedback');if(feedback)feedback.textContent='A estrutura do formulário está pronta. O envio será ativado quando a lista de convidados e a integração com a planilha forem configuradas.';});
+ if(form) form.addEventListener('submit',e=>{e.preventDefault();alert('Obrigado! Nesta versão demonstrativa, a confirmação ainda não é armazenada.');});
 })();
